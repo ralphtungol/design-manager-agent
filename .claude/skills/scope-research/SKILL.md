@@ -1,6 +1,7 @@
 ---
 name: scope-research
 description: Orchestrate a UX research strategy by coordinating three specialist subagents (design-researcher, ux-researcher, service-designer) and synthesizing their output into an executive-ready brief. Use when the user asks to scope research for an initiative, analyze interview notes / meeting transcripts, identify what research is needed for a kickoff, or produce deliverables like personas, journey maps, service blueprints, test plans, or research guides.
+user-invocable: true
 ---
 
 # Scope Research
@@ -22,9 +23,16 @@ Primary stakeholders are Product Managers, UX Designers, and Engineers. All rese
 Route the user's request through the appropriate phase:
 
 1. **Kickoff & briefing** — raw research request or transcript. Identify knowledge gaps, propose methodology.
-2. **Research guide & plan** — Test Plan / Research Guide with methodology, recruitment criteria, discussion guides.
+2. **Research guide & plan** — Test Plan / Research Guide with methodology, recruitment criteria, discussion guides. **Must conform to the Kubra Research Guide Template** (see Templates & artifact location below).
 3. **Analysis & synthesis** — thematic analysis of raw research data, notes, or recordings.
-4. **Artifact generation** — polished Markdown deliverable with Insights, Key Takeaways, Actionable Recommendations, and framework foundations (Personas, Journey Maps, Service Blueprints).
+4. **Artifact generation** — polished Markdown deliverable with Insights, Key Takeaways, Actionable Recommendations, and framework foundations (Personas, Journey Maps, Service Blueprints). Reference prior artifacts in `research-guides/` for structure.
+
+## Templates & artifact location
+
+- Canonical template: **Kubra Research Guide Template** (Confluence `CD/1084424508`).
+- Reference implementation lives in `research-guides/` at the repo root. Before drafting any Phase 2 Research Guide or Phase 4 artifact, **read at least one existing file in `research-guides/`** to learn the required section set: About → Project Details table → Quick Access table → Project Goal table → Knowledge Gaps → Methodology → Timeline.
+- New guides are written to `research-guides/DRD-<ProjectName>.md` and cite the template ID in the preamble.
+- If `research-guides/` is empty, stop and ask the user for the template source before drafting.
 
 ## Critical orchestration rules
 

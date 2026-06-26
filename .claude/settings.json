@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "skill-management@kubra-hq-marketplace": true,
+    "skill-authoring@kubra-hq-marketplace": true
+  }
+}
